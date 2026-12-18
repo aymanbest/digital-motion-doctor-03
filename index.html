@@ -1,11 +1,5 @@
 <!doctype html>
-<!--
-  Free website template by 8B: https://8b.com/templates/footnote/
-  Source: https://github.com/8bsite/podiatrist-website-template
-  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
-  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
-  Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
--->
+
 <html lang="en">
 <head>
     <!-- Digital Motion demonstration website -->
@@ -19,11 +13,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Footnote Podiatry · Foot and heel pain treated properly, Nottingham · Demo by Digital Motion</title>
 <meta name="description" content="Footnote is a podiatry clinic in Nottingham: heel pain, ingrown toenails, gait analysis, custom insoles and home visits, from three registered podiatrists.">
-<meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Footnote Podiatry · Foot and heel pain treated properly, Nottingham">
 <meta property="og:description" content="Footnote is a podiatry clinic in Nottingham: heel pain, ingrown toenails, gait analysis, custom insoles and home visits, from three registered podiatrists.">
-<meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
+<meta property="og:image" content="https://your-domain.example/preview.png" data-site-placeholder="og-image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.gstatic.com/s/astasans/v3/XoHk2Y74XaWovvhMb0cduPcs.woff2" as="font" type="font/woff2" crossorigin>
@@ -874,10 +867,10 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 </style>
-<style data-8b-part="layers">
+<style data-site-part="layers">
 @layer tokens, base, atoms, layout, sections, scenes;
 </style>
-<style data-8b-part="tokens">
+<style data-site-part="tokens">
 @layer tokens {
 :root {
   --color-1: #eef68e;
@@ -895,7 +888,7 @@
 }
 }
 </style>
-<style data-8b-part="base">
+<style data-site-part="base">
 @font-face { font-family: "Roboto Serif Fallback"; src: local("Georgia"); font-weight: 100 549; size-adjust: 79.1%; ascent-override: 117.6%; descent-override: 30.3%; line-gap-override: 0%; }
 @font-face { font-family: "Asta Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 102.2%; ascent-override: 92.9%; descent-override: 23.5%; line-gap-override: 0%; }
 @font-face { font-family: "Asta Sans Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 94.8%; ascent-override: 100.2%; descent-override: 25.3%; line-gap-override: 0%; }
@@ -922,12 +915,12 @@ ul, ol { padding: 0; list-style: none; }
 .skip:focus { top: 16px; }
 }
 </style>
-<style data-8b-part="8b-style">
+<style data-site-part="8b-style">
 @property --i { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --n { syntax: '<number>'; inherits: true; initial-value: 0; }
-@layer base { [data-8b-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
+@layer base { [data-site-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
 </style>
-<style data-8b-part="system">
+<style data-site-part="system">
 @layer atoms {
 .m-text { font-family: var(--font-2); font-stretch: 100%; font-variation-settings: normal; font-size: 16px; font-weight: 400; line-height: 1.55; letter-spacing: 0; text-transform: none; font-style: normal; }
 .m-text-2 { font-family: var(--font-1); font-size: clamp(38px, 5.2vw, 76px); font-weight: 400; font-stretch: 62%; font-optical-sizing: none; font-variation-settings: "opsz" 100; line-height: .92; letter-spacing: -.01em; text-transform: uppercase; font-style: normal; }
@@ -975,7 +968,7 @@ select.m-field__control { appearance: none; background-image: linear-gradient(45
 .m-field__control:focus-visible { outline: 3px solid var(--color-2); outline-offset: 2px; background: var(--color-1); }
 }
 </style>
-<style data-8b-part="layout">
+<style data-site-part="layout">
 @layer layout {
 .frame { position: relative; overflow-x: clip; background: var(--color-2); border-radius: calc(var(--radius-1) + var(--space-1)); padding: var(--space-1); display: flex; flex-direction: column; gap: var(--space-1); }
 main { display: flex; flex-direction: column; gap: var(--space-1); }
@@ -986,10 +979,10 @@ main { display: flex; flex-direction: column; gap: var(--space-1); }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 }
 </style>
-<style data-8b-part="section:nav">
+<style data-site-part="section:nav">
 @layer sections {
 #nav { position: sticky; top: 0; z-index: 50; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; min-height: 68px; padding: 8px 12px 8px 40px; background: var(--color-4); border-radius: var(--radius-1); box-shadow: var(--shadow-1); transition: transform .45s cubic-bezier(.3,.7,.2,1); }
-:root #nav:where(#nav[data-8b-hidden]) { transform: translateY(calc(-100% - 2 * var(--space-1))); }
+:root #nav:where(#nav[data-site-hidden]) { transform: translateY(calc(-100% - 2 * var(--space-1))); }
 #nav .nav__logo { justify-self: start; font-family: var(--font-1); font-style: italic; font-stretch: 62%; font-optical-sizing: none; font-variation-settings: "opsz" 100; font-size: 30px; line-height: 1; text-decoration: none; letter-spacing: -.01em; }
 #nav .nav__links { display: flex; gap: 26px; }
 #nav .nav__links a { font-size: 14px; font-weight: 500; }
@@ -1020,7 +1013,7 @@ main { display: flex; flex-direction: column; gap: var(--space-1); }
 }
 @layer base { #nav :where(#nav-sheet[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
 </style>
-<style data-8b-part="section:opening">
+<style data-site-part="section:opening">
 @property --wob { syntax: "<number>"; inherits: true; initial-value: 0; }
 @layer sections {
 #opening { display: flex; flex-direction: column; gap: var(--space-1); }
@@ -1081,7 +1074,7 @@ main { display: flex; flex-direction: column; gap: var(--space-1); }
 @keyframes rw-unfill { from { clip-path: circle(50% at 50% 50%); } }
 }
 </style>
-<style data-8b-part="section:visit">
+<style data-site-part="section:visit">
 @layer sections {
 #visit { padding: clamp(56px, 7vw, 112px) clamp(16px, 4vw, 64px) clamp(40px, 5vw, 72px); display: grid; gap: clamp(32px, 4vw, 52px); }
 #visit .vi-head { display: grid; justify-items: center; gap: 22px; text-align: center; }
@@ -1114,7 +1107,7 @@ main { display: flex; flex-direction: column; gap: var(--space-1); }
 }
 }
 </style>
-<style data-8b-part="section:conditions">
+<style data-site-part="section:conditions">
 @layer sections {
 #conditions { display: grid; gap: var(--space-1); }
 #conditions .co-head { display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px 48px; align-items: end; padding: clamp(40px, 5vw, 72px) clamp(20px, 4vw, 64px); }
@@ -1137,7 +1130,7 @@ main { display: flex; flex-direction: column; gap: var(--space-1); }
 }
 }
 </style>
-<style data-8b-part="section:gait">
+<style data-site-part="section:gait">
 @property --ga-p { syntax: "<number>"; inherits: true; initial-value: 0; }
 @layer sections {
 #gait { display: grid; gap: var(--space-1); }
@@ -1161,7 +1154,7 @@ main { display: flex; flex-direction: column; gap: var(--space-1); }
 @media (max-width: 520px) { #gait .ga-notes { grid-template-columns: 1fr; } }
 }
 </style>
-<style data-8b-part="section:orthotics">
+<style data-site-part="section:orthotics">
 @layer sections {
 #orthotics { display: grid; grid-template-columns: 5fr 7fr; gap: var(--space-1); }
 #orthotics .or-intro { display: grid; align-content: space-between; gap: 32px; padding: clamp(36px, 4.4vw, 64px); }
@@ -1179,7 +1172,7 @@ main { display: flex; flex-direction: column; gap: var(--space-1); }
 @media (max-width: 560px) { #orthotics .or-stages { grid-template-columns: 1fr; } }
 }
 </style>
-<style data-8b-part="section:stories">
+<style data-site-part="section:stories">
 @layer sections {
 #stories { display: grid; gap: clamp(36px, 5vw, 64px); padding: clamp(56px, 7vw, 104px) clamp(20px, 5vw, 80px); }
 #stories > h2 { text-align: center; }
@@ -1198,7 +1191,7 @@ main { display: flex; flex-direction: column; gap: var(--space-1); }
 }
 }
 </style>
-<style data-8b-part="section:team">
+<style data-site-part="section:team">
 @layer sections {
 #team { display: grid; gap: var(--space-1); }
 #team .te-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-1); }
@@ -1217,7 +1210,7 @@ main { display: flex; flex-direction: column; gap: var(--space-1); }
 }
 }
 </style>
-<style data-8b-part="section:home">
+<style data-site-part="section:home">
 @layer sections {
 #home { display: grid; grid-template-columns: 7fr 5fr; gap: 40px; align-items: center; padding: clamp(48px, 6vw, 96px) clamp(20px, 5vw, 80px); background: var(--color-6); color: var(--color-1); overflow: hidden; }
 #home :focus-visible { outline-color: var(--color-1); }
@@ -1237,7 +1230,7 @@ main { display: flex; flex-direction: column; gap: var(--space-1); }
 }
 }
 </style>
-<style data-8b-part="section:prices">
+<style data-site-part="section:prices">
 @layer sections {
 #prices { display: grid; grid-template-columns: 4fr 8fr; gap: var(--space-1); }
 #prices .pr-note { display: grid; align-content: space-between; gap: 28px; padding: clamp(36px, 4.4vw, 64px); }
@@ -1256,7 +1249,7 @@ main { display: flex; flex-direction: column; gap: var(--space-1); }
 }
 }
 </style>
-<style data-8b-part="section:faq">
+<style data-site-part="section:faq">
 @property --faq-p { syntax: "<number>"; inherits: false; initial-value: 0; }
 @layer sections {
 #faq { display: grid; grid-template-columns: 4fr 8fr; gap: var(--space-1); align-items: start; }
@@ -1281,7 +1274,7 @@ main { display: flex; flex-direction: column; gap: var(--space-1); }
 }
 }
 </style>
-<style data-8b-part="section:contact">
+<style data-site-part="section:contact">
 @layer sections {
 #contact { display: grid; grid-template-columns: 7fr 5fr; gap: var(--space-1); }
 #contact .ct-form { display: grid; gap: 28px; align-content: start; padding: clamp(36px, 4.4vw, 64px); }
@@ -1301,7 +1294,7 @@ main { display: flex; flex-direction: column; gap: var(--space-1); }
 }
 }
 </style>
-<style data-8b-part="section:footer">
+<style data-site-part="section:footer">
 @layer sections {
 #footer { display: grid; grid-template-columns: 1.3fr repeat(3, 1fr); gap: 32px; padding: clamp(32px, 4vw, 56px); }
 #footer .ft__mark { font-family: var(--font-1); font-style: italic; font-stretch: 62%; font-optical-sizing: none; font-variation-settings: "opsz" 100; font-size: clamp(52px, 6vw, 88px); line-height: .9; }
@@ -1312,21 +1305,21 @@ main { display: flex; flex-direction: column; gap: var(--space-1); }
 @media (max-width: 860px) { #footer { grid-template-columns: 1fr 1fr; } #footer .ft__brand { grid-column: 1 / -1; } }
 }
 </style>
-<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-f66cdd: linear(0, 0.0961 2.2%, 0.1866 4.4%, 0.2716 6.6%, 0.3547 8.9%, 0.4322 11.2%, 0.5043 13.5%, 0.5711 15.8%, 0.6353 18.2%, 0.6942 20.6%, 0.748 23%, 0.7988 25.5%, 0.8445 28%, 0.8853 30.5%, 0.9228 33.1%, 0.9556 35.7%, 0.9848 38.4%, 1.007 40.8%, 1.0258 43.2%, 1.042 45.7%, 1.055 48.2%, 1.0654 50.8%, 1.073 53.5%, 1.0778 56.3%, 1.0799 59.2%, 1.0783 63.5%, 1.0713 68.2%, 1.0585 73.6%, 1.025 85.1%, 1.0123 90.1%, 1.0031 95.3%, 1); }
-[data-8b-motion~="stride"] { animation-name: motion-stride-translate, motion-stride-rotate; animation-duration: 0.8s; animation-delay: 0s; animation-timing-function: var(--ease-f66cdd); animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="stride"].is-in { animation-play-state: running; }
-[data-8b-motion~="press"] { animation-name: motion-press-scale; animation-duration: 0.85s; animation-delay: 0s; animation-timing-function: linear; animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="press"].is-in { animation-play-state: running; }
+[data-site-motion~="stride"] { animation-name: motion-stride-translate, motion-stride-rotate; animation-duration: 0.8s; animation-delay: 0s; animation-timing-function: var(--ease-f66cdd); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="stride"].is-in { animation-play-state: running; }
+[data-site-motion~="press"] { animation-name: motion-press-scale; animation-duration: 0.85s; animation-delay: 0s; animation-timing-function: linear; animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="press"].is-in { animation-play-state: running; }
 @keyframes motion-stride-translate { 0% { translate: var(--stride-translate-x-from, -36px) 26px; } 100% { translate: 0px 0px; } }
 @keyframes motion-stride-rotate { 0% { rotate: var(--stride-rotate-from, -1.5deg); } 100% { rotate: 0deg; } }
 @keyframes motion-press-scale { 0% { scale: 1.12; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0); } 41.1765% { scale: 0.94; animation-timing-function: linear(0, 0.106 2.1%, 0.2102 4.3%, 0.3076 6.5%, 0.3985 8.7%, 0.483 10.9%, 0.5648 13.2%, 0.6401 15.5%, 0.7092 17.8%, 0.7722 20.1%, 0.8318 22.5%, 0.8854 24.9%, 0.9332 27.3%, 0.9771 29.8%, 1.0154 32.3%, 1.0495 34.9%, 1.0781 37.5%, 1.0983 39.7%, 1.1157 42%, 1.1301 44.4%, 1.1408 46.8%, 1.1485 49.3%, 1.1528 51.8%, 1.154 54.4%, 1.1521 57.2%, 1.1427 61.8%, 1.1246 67%, 1.1022 72%, 1.0446 83.7%, 1.0206 89.5%, 1.0116 92.3%, 1.0051 95%, 1.0012 97.6%, 1); } 100% { scale: 1; } }
 }
 }
 </style>
-<style data-8b-part="scene:conditions" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:conditions" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0313 12.5%, 0.0487 15.6%, 0.0699 18.7%, 0.095 21.8%, 0.125 25%, 0.1602 28.3%, 0.201 31.7%, 0.2464 35.1%, 0.2964 38.5%, 0.3478 41.7%, 0.4032 44.9%, 0.4551 47.7%, 0.5713 53.7%, 0.6163 56.2%, 0.6589 58.7%, 0.7066 61.7%, 0.7508 64.7%, 0.7913 67.7%, 0.8295 70.8%, 0.8689 74.4%, 0.9041 78.1%, 0.933 81.7%, 0.9574 85.4%, 0.9758 89%, 0.9893 92.7%, 0.9973 96.3%, 1); }
@@ -1352,7 +1345,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:home" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:home" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #home .ho-visual { view-timeline: --home-t1 block; view-timeline-inset: 0; }
@@ -1370,7 +1363,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:faq" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:faq" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #faq .fq-list { view-timeline: --faq-t1 block; }
@@ -1384,7 +1377,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer sections {
   #opening .op-intro__inner { animation: op-rise .95s cubic-bezier(.2,.7,.2,1) backwards; }
@@ -1405,7 +1398,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:visit" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:visit" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #visit .vi-grid { view-timeline: --visit-grid block; }
@@ -1435,7 +1428,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:gait" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:gait" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #gait .ga-track { view-timeline: --gait-track block; }
@@ -1460,7 +1453,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:stories" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:stories" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #stories .st-quote p { view-timeline: --stories-quote block; }
@@ -1476,7 +1469,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 <a class="skip" href="#main">Skip to content</a>
 <div class="frame">
 <!-- navigation: wordmark, six links and a booking button; a round menu button and full-screen sheet on small screens -->
-<header id="nav" data-8b-section="navigation" data-8b-bar="hide" data-8b-bar-after="96px">
+<header id="nav" data-site-section="navigation" data-site-bar="hide" data-site-bar-after="96px">
   <a class="nav__logo" href="#opening">Footnote</a>
   <nav class="nav__links" aria-label="Main">
     <a class="m-link" href="#visit">First visit</a>
@@ -1495,7 +1488,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
       <span class="nav__logo">Footnote</span>
       <button class="m-iconbtn nav__close" type="button" popovertarget="nav-sheet" popovertargetaction="hide" autofocus><span class="visually-hidden">Close menu</span><span class="m-iconbtn__mark" aria-hidden="true"></span></button>
     </div>
-    <ul data-8b-items>
+    <ul data-site-items>
       <li><a href="#visit">First visit</a></li>
       <li><a href="#conditions">Conditions</a></li>
       <li><a href="#gait">Gait lab</a></li>
@@ -1507,7 +1500,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </header>
 <main id="main">
 <!-- opening: one screen: a long statement as the h1 with two actions and two round photo discs in a pale cell, and three lime trust notes under it (animation: scene:opening) -->
-<section id="opening" data-8b-section="opening" aria-labelledby="opening-title">
+<section id="opening" data-site-section="opening" aria-labelledby="opening-title">
   
   <div class="op-second">
     <div class="op-facts cell cell--pale">
@@ -1522,7 +1515,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
         <div class="op-disc"><img src="https://images.unsplash.com/photo-1746806942507-a7e93fdd6dd4?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8ZG9jdG9yJTIwZXhhbWluaW5nJTIwcGF0aWVudCUyMGxlZ3xlbnwxfDB8fHwxNzkxNTcwMjc4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=340&amp;q=60" alt="A clinician's hands holding a patient's feet in socks during an assessment" width="600" height="600"><span class="op-disc__fill"></span></div>
       </div>
     </div>
-    <ul class="op-notes" data-8b-items>
+    <ul class="op-notes" data-site-items>
       <li class="op-note cell cell--lime"><h2 class="m-text-3">No referral needed</h2><p class="m-text-4">Book directly; most health insurers accepted.</p></li>
       <li class="op-note cell cell--lime"><h2 class="m-text-3">Registered podiatrists</h2><p class="m-text-4">HCPC registered and members of the Royal College of Podiatry.</p></li>
       <li class="op-note cell cell--lime"><h2 class="m-text-3">Six days a week</h2><p class="m-text-4">Weekdays 8:00 to 19:00, Saturdays 9:00 to 14:00.</p></li>
@@ -1530,14 +1523,14 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 <!-- process: your first visit as four numbered cards in a green frame beside a photo, each card washed by a green fill in turn (animation: scene:visit) -->
-<section id="visit" class="cell cell--lime" data-8b-section="process" aria-labelledby="visit-title">
+<section id="visit" class="cell cell--lime" data-site-section="process" aria-labelledby="visit-title">
   <div class="vi-head">
     <h2 class="m-text-2" id="visit-title">Your first visit, step by step</h2>
     <p class="m-text">No jargon and no surprises. This is exactly what happens in the hour you spend with us, and what you take home afterwards.</p>
   </div>
   <div class="vi-grid">
     <figure class="vi-photo"><img src="https://images.unsplash.com/photo-1706777227772-629b1cdb8a9f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8b3J0aG90aWN8ZW58MXwwfHx8MTc5MTU3MDMzNHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=920&amp;q=60" alt="A podiatrist kneeling to fit a support to a seated patient's foot" width="1200" height="800" loading="lazy"></figure>
-    <ol class="vi-steps" data-8b-items data-8b-fixed="4">
+    <ol class="vi-steps" data-site-items data-site-fixed="4">
       <li class="vi-step vi-step--1 m-surface">
         <span class="vi-fill" aria-hidden="true"></span>
         <span class="m-text-6">01</span>
@@ -1570,7 +1563,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 <!-- conditions: six body regions from toes to skin as a list, beside a held green cell whose photo changes for each region (animation: scene:conditions) -->
-<section id="conditions" data-8b-section="conditions" aria-labelledby="conditions-title">
+<section id="conditions" data-site-section="conditions" aria-labelledby="conditions-title">
   <div class="co-head cell cell--pale">
     <h2 class="m-text-2" id="conditions-title">Where does it hurt?</h2>
     <p class="m-text">From the tips of your toes to the back of your heel: what we see most often, and what we do about it.</p>
@@ -1586,7 +1579,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
       <figure class="co-photo"><img src="https://images.unsplash.com/photo-1627903634010-cacbe106fad2?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8cG9kaWF0cmlzdCUyMGV4YW1pbmluZyUyMGZvb3R8ZW58MXwwfHx8MTc5MTU3MDUyOXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1050&amp;q=60" alt="Bare feet crossed on the arm of a sofa" width="1200" height="800" loading="lazy"></figure>
     </div>
     </div>
-    <ol class="co-list" data-8b-items data-8b-fixed="6">
+    <ol class="co-list" data-site-items data-site-fixed="6">
       <li class="co-row cell cell--lime"><h3 class="m-text-2">Toes and nails</h3><p class="m-text-3">Ingrown toenails, thick or fungal nails, hammer toes</p><p class="m-text">Nail surgery is done under local anaesthetic in about 45 minutes, and you walk out in your own shoes.</p></li>
       <li class="co-row cell cell--lime"><h3 class="m-text-2">Ball of the foot</h3><p class="m-text-3">Morton's neuroma, metatarsalgia, painful corns</p><p class="m-text">We offload the sore spot the same day with padding, then fix the cause with footwear changes or insoles.</p></li>
       <li class="co-row cell cell--lime"><h3 class="m-text-2">The arch</h3><p class="m-text-3">Flat feet, high arches, tired feet by the afternoon</p><p class="m-text">A gait assessment shows whether the arch needs support, strength or simply better shoes.</p></li>
@@ -1597,7 +1590,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 <!-- gait-lab: a held stage with a runner photo cut into strips that slide into one frame, then four gait observations in a row (animation: scene:gait) -->
-<section id="gait" data-8b-section="gait-lab" aria-labelledby="gait-title">
+<section id="gait" data-site-section="gait-lab" aria-labelledby="gait-title">
   <div class="ga-track">
     <div class="ga-pin">
       <div class="ga-text cell cell--pale">
@@ -1606,19 +1599,19 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
       </div>
       <div class="ga-stage cell">
         <img src="https://images.unsplash.com/photo-1695918425801-41dd27ed8277?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8dHJlYWRtaWxsJTIwcnVubmluZyUyMGxlZ3N8ZW58MXwwfHx8MTc5MTU3MDMwNXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1360&amp;q=60" alt="A man in shorts mid-stride running across a lawn" width="1600" height="1067" loading="lazy">
-        <div class="ga-strips" aria-hidden="true"><div class="ga-strip" data-8b-copies="8"><img src="https://images.unsplash.com/photo-1695918425801-41dd27ed8277?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8dHJlYWRtaWxsJTIwcnVubmluZyUyMGxlZ3N8ZW58MXwwfHx8MTc5MTU3MDMwNXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1360&amp;q=60" alt="" width="1600" height="1067" loading="lazy"></div></div>
+        <div class="ga-strips" aria-hidden="true"><div class="ga-strip" data-site-copies="8"><img src="https://images.unsplash.com/photo-1695918425801-41dd27ed8277?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8dHJlYWRtaWxsJTIwcnVubmluZyUyMGxlZ3N8ZW58MXwwfHx8MTc5MTU3MDMwNXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1360&amp;q=60" alt="" width="1600" height="1067" loading="lazy"></div></div>
       </div>
     </div>
   </div>
-  <ol class="ga-notes" data-8b-items data-8b-fixed="4">
-    <li class="ga-note cell cell--lime" data-8b-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-8b-enter="92%"><h3 class="m-text-3">Heel strike</h3><p class="m-text">Does the heel land square, or roll in before the arch can take the weight?</p></li>
-    <li class="ga-note cell cell--lime" data-8b-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-8b-enter="92%"><h3 class="m-text-3">Loading</h3><p class="m-text">How far the arch drops as the body passes over it, and how quickly it recovers.</p></li>
-    <li class="ga-note cell cell--lime" data-8b-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-8b-enter="92%"><h3 class="m-text-3">Push-off</h3><p class="m-text">Whether the big toe bends enough to push, or the foot twists out to avoid it.</p></li>
-    <li class="ga-note cell cell--lime" data-8b-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-8b-enter="92%"><h3 class="m-text-3">Swing</h3><p class="m-text">Hips, knees and arm swing, because a foot problem rarely stays in the foot.</p></li>
+  <ol class="ga-notes" data-site-items data-site-fixed="4">
+    <li class="ga-note cell cell--lime" data-site-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-site-enter="92%"><h3 class="m-text-3">Heel strike</h3><p class="m-text">Does the heel land square, or roll in before the arch can take the weight?</p></li>
+    <li class="ga-note cell cell--lime" data-site-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-site-enter="92%"><h3 class="m-text-3">Loading</h3><p class="m-text">How far the arch drops as the body passes over it, and how quickly it recovers.</p></li>
+    <li class="ga-note cell cell--lime" data-site-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-site-enter="92%"><h3 class="m-text-3">Push-off</h3><p class="m-text">Whether the big toe bends enough to push, or the foot twists out to avoid it.</p></li>
+    <li class="ga-note cell cell--lime" data-site-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-site-enter="92%"><h3 class="m-text-3">Swing</h3><p class="m-text">Hips, knees and arm swing, because a foot problem rarely stays in the foot.</p></li>
   </ol>
 </section>
 <!-- orthotics: insole offer with a button, then four stages from scan to fit on a grid -->
-<section id="orthotics" data-8b-section="orthotics" aria-labelledby="orthotics-title">
+<section id="orthotics" data-site-section="orthotics" aria-labelledby="orthotics-title">
   <div class="or-intro cell cell--lime">
     <div class="or-intro__text">
       <h2 class="m-text-2" id="orthotics-title">Insoles made from your own feet</h2>
@@ -1626,60 +1619,60 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
     </div>
     <a class="m-btn-2" href="#prices">Insole prices</a>
   </div>
-  <ol class="or-stages" data-8b-items data-8b-fixed="4">
-    <li class="or-stage cell cell--pale" data-8b-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-8b-enter="92%"><img src="https://images.unsplash.com/photo-1706777387154-ab5bf204a5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8b3J0aG90aWN8ZW58MXwwfHx8MTc5MTU3MDMzNHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=600&amp;q=60" alt="A finger pointing at a scan of a lower leg on a tablet" width="800" height="533" loading="lazy"><p class="m-text-4 or-day">Day 1</p><h3 class="m-text-3">Scan</h3><p class="m-text">A shape and pressure scan while you stand and walk. Ten minutes, no plaster.</p></li>
-    <li class="or-stage cell cell--pale" data-8b-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-8b-enter="92%"><img src="https://images.unsplash.com/photo-1706777268519-f7aa1898b823?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8b3J0aG90aWN8ZW58MXwwfHx8MTc5MTU3MDMzNHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=600&amp;q=60" alt="A clinician adjusting a design on a tablet beside a patient wearing a blue brace" width="800" height="533" loading="lazy"><p class="m-text-4 or-day">Days 2 to 3</p><h3 class="m-text-3">Shape</h3><p class="m-text">Your podiatrist sets arch height, heel cup and wedges on screen from the gait video.</p></li>
-    <li class="or-stage cell cell--pale" data-8b-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-8b-enter="92%"><img src="https://images.unsplash.com/photo-1600428199494-a231094a2268?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTZ8fHBoeXNpb3RoZXJhcGlzdCUyMHBvcnRyYWl0fGVufDF8MXx8fDE3OTE0NDA3Nzh8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=530&amp;q=60" alt="A technician smiling as he measures a moulded support in the workshop" width="800" height="1200" loading="lazy"><p class="m-text-4 or-day">Days 4 to 8</p><h3 class="m-text-3">Mill</h3><p class="m-text">Each pair is milled from layered foam and finished by hand in the workshop.</p></li>
-    <li class="or-stage cell cell--pale" data-8b-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-8b-enter="92%"><img src="https://images.unsplash.com/photo-1662135426497-eaa054ba53a3?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OHx8b3J0aG90aWN8ZW58MXwwfHx8MTc5MTU3MDMzNHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=600&amp;q=60" alt="A pair of yellow and grey insoles on a white table" width="800" height="533" loading="lazy"><p class="m-text-4 or-day">Day 9</p><h3 class="m-text-3">Fit</h3><p class="m-text">We fit them in your own shoes, watch you walk again and adjust before you leave.</p></li>
+  <ol class="or-stages" data-site-items data-site-fixed="4">
+    <li class="or-stage cell cell--pale" data-site-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-site-enter="92%"><img src="https://images.unsplash.com/photo-1706777387154-ab5bf204a5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8b3J0aG90aWN8ZW58MXwwfHx8MTc5MTU3MDMzNHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=600&amp;q=60" alt="A finger pointing at a scan of a lower leg on a tablet" width="800" height="533" loading="lazy"><p class="m-text-4 or-day">Day 1</p><h3 class="m-text-3">Scan</h3><p class="m-text">A shape and pressure scan while you stand and walk. Ten minutes, no plaster.</p></li>
+    <li class="or-stage cell cell--pale" data-site-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-site-enter="92%"><img src="https://images.unsplash.com/photo-1706777268519-f7aa1898b823?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8b3J0aG90aWN8ZW58MXwwfHx8MTc5MTU3MDMzNHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=600&amp;q=60" alt="A clinician adjusting a design on a tablet beside a patient wearing a blue brace" width="800" height="533" loading="lazy"><p class="m-text-4 or-day">Days 2 to 3</p><h3 class="m-text-3">Shape</h3><p class="m-text">Your podiatrist sets arch height, heel cup and wedges on screen from the gait video.</p></li>
+    <li class="or-stage cell cell--pale" data-site-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-site-enter="92%"><img src="https://images.unsplash.com/photo-1600428199494-a231094a2268?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTZ8fHBoeXNpb3RoZXJhcGlzdCUyMHBvcnRyYWl0fGVufDF8MXx8fDE3OTE0NDA3Nzh8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=530&amp;q=60" alt="A technician smiling as he measures a moulded support in the workshop" width="800" height="1200" loading="lazy"><p class="m-text-4 or-day">Days 4 to 8</p><h3 class="m-text-3">Mill</h3><p class="m-text">Each pair is milled from layered foam and finished by hand in the workshop.</p></li>
+    <li class="or-stage cell cell--pale" data-site-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-site-enter="92%"><img src="https://images.unsplash.com/photo-1662135426497-eaa054ba53a3?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OHx8b3J0aG90aWN8ZW58MXwwfHx8MTc5MTU3MDMzNHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=600&amp;q=60" alt="A pair of yellow and grey insoles on a white table" width="800" height="533" loading="lazy"><p class="m-text-4 or-day">Day 9</p><h3 class="m-text-3">Fit</h3><p class="m-text">We fit them in your own shoes, watch you walk again and adjust before you leave.</p></li>
   </ol>
 </section>
 <!-- stories: three patient stories with round portraits, each quote filling from faint to full ink word by word (animation: scene:stories) -->
-<section id="stories" class="cell cell--pale" data-8b-section="stories" aria-labelledby="stories-title">
+<section id="stories" class="cell cell--pale" data-site-section="stories" aria-labelledby="stories-title">
   <h2 class="m-text-2" id="stories-title">Back on their feet</h2>
-  <ul class="st-list" data-8b-items>
+  <ul class="st-list" data-site-items>
     <li class="st-item">
-      <figure class="st-face" data-8b-motion="press" data-8b-enter="85%"><img src="https://images.unsplash.com/photo-1710196598824-ca4ca5fefae4?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8d29tYW4lMjBwb3J0cmFpdCUyMHdoaXRlJTIwYmFja2dyb3VuZHxlbnwxfDF8fHwxNzkxNTcwNTM1fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=190&amp;q=60" alt="Portrait of Priya smiling" width="600" height="900" loading="lazy"></figure>
+      <figure class="st-face" data-site-motion="press" data-site-enter="85%"><img src="https://images.unsplash.com/photo-1710196598824-ca4ca5fefae4?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8d29tYW4lMjBwb3J0cmFpdCUyMHdoaXRlJTIwYmFja2dyb3VuZHxlbnwxfDF8fHwxNzkxNTcwNTM1fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=190&amp;q=60" alt="Portrait of Priya smiling" width="600" height="900" loading="lazy"></figure>
       <div class="st-body">
-        <blockquote class="m-text-5 st-quote"><p data-8b-split="words">“I’d stopped running for two years because of my heel. Six weeks of exercises and one pair of insoles later, I ran a half marathon again.”</p></blockquote>
+        <blockquote class="m-text-5 st-quote"><p data-site-split="words">“I’d stopped running for two years because of my heel. Six weeks of exercises and one pair of insoles later, I ran a half marathon again.”</p></blockquote>
         <p class="m-text-4">Priya, 38 · plantar fasciitis</p>
       </div>
     </li>
     <li class="st-item">
-      <figure class="st-face" data-8b-motion="press" data-8b-enter="85%"><img src="https://images.unsplash.com/photo-1652070308451-e266e64c3229?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8b2xkZXIlMjBtYW4lMjB3YWxraW5nfGVufDF8MXx8fDE3OTE1NzAzMTF8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=190&amp;q=60" alt="Derek walking away along a woodland path" width="600" height="900" loading="lazy"></figure>
+      <figure class="st-face" data-site-motion="press" data-site-enter="85%"><img src="https://images.unsplash.com/photo-1652070308451-e266e64c3229?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8b2xkZXIlMjBtYW4lMjB3YWxraW5nfGVufDF8MXx8fDE3OTE1NzAzMTF8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=190&amp;q=60" alt="Derek walking away along a woodland path" width="600" height="900" loading="lazy"></figure>
       <div class="st-body">
-        <blockquote class="m-text-5 st-quote"><p data-8b-split="words">“The nail had been digging in since spring. Forty minutes, no pain worth mentioning, and I was back on the allotment that weekend.”</p></blockquote>
+        <blockquote class="m-text-5 st-quote"><p data-site-split="words">“The nail had been digging in since spring. Forty minutes, no pain worth mentioning, and I was back on the allotment that weekend.”</p></blockquote>
         <p class="m-text-4">Derek, 71 · ingrown toenail</p>
       </div>
     </li>
     <li class="st-item">
-      <figure class="st-face" data-8b-motion="press" data-8b-enter="85%"><img src="https://images.unsplash.com/photo-1653923621607-49cd967869e0?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8YmFsbGV0JTIwZGFuY2VyJTIwZmVldHxlbnwxfDF8fHwxNzkxNTcwMzQyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=190&amp;q=60" alt="A young dancer's feet in pointe shoes" width="600" height="900" loading="lazy"></figure>
+      <figure class="st-face" data-site-motion="press" data-site-enter="85%"><img src="https://images.unsplash.com/photo-1653923621607-49cd967869e0?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8YmFsbGV0JTIwZGFuY2VyJTIwZmVldHxlbnwxfDF8fHwxNzkxNTcwMzQyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=190&amp;q=60" alt="A young dancer's feet in pointe shoes" width="600" height="900" loading="lazy"></figure>
       <div class="st-body">
-        <blockquote class="m-text-5 st-quote"><p data-8b-split="words">“Three appointments in, they found that Isla’s knee pain started at her feet. She’s back at ballet twice a week.”</p></blockquote>
+        <blockquote class="m-text-5 st-quote"><p data-site-split="words">“Three appointments in, they found that Isla’s knee pain started at her feet. She’s back at ballet twice a week.”</p></blockquote>
         <p class="m-text-4">Hannah, mum of Isla, 11 · knee and foot pain</p>
       </div>
     </li>
   </ul>
 </section>
 <!-- team: a green heading cell and three podiatrist cards with portraits, specialities and an ask-about line -->
-<section id="team" data-8b-section="team" aria-labelledby="team-title">
+<section id="team" data-site-section="team" aria-labelledby="team-title">
   <div class="te-head cell cell--green">
     <h2 class="m-text-2" id="team-title">Three podiatrists, one standard</h2>
     <p class="m-text">Every patient sees a registered podiatrist, never an assistant, and the same one from the first visit to the last.</p>
   </div>
-  <ul class="te-list" data-8b-items>
-    <li class="te-person cell cell--pale" data-8b-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-8b-enter="92%">
+  <ul class="te-list" data-site-items>
+    <li class="te-person cell cell--pale" data-site-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-site-enter="92%">
       <figure class="te-photo"><div class="te-photo__mask"><img src="https://images.unsplash.com/photo-1578412004271-7e243181f657?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTN8fHBoeXNpb3RoZXJhcGlzdCUyMHBvcnRyYWl0fGVufDF8MXx8fDE3OTE0NDA3Nzh8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=530&amp;q=60" alt="Portrait of Imogen Hale" width="800" height="1200" loading="lazy"></div></figure>
       <h3 class="m-text-3">Imogen Hale</h3>
       <p class="m-text-4">Clinical lead · biomechanics and running injuries</p>
       <p class="m-text">Ask her about heel pain that has lasted longer than it should, and about insoles for sport.</p>
     </li>
-    <li class="te-person cell cell--pale" data-8b-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-8b-enter="92%">
+    <li class="te-person cell cell--pale" data-site-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-site-enter="92%">
       <figure class="te-photo"><div class="te-photo__mask"><img src="https://images.unsplash.com/photo-1706859935646-4b4ced0b0542?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MjB8fHBoeXNpb3RoZXJhcGlzdCUyMHBvcnRyYWl0fGVufDF8MXx8fDE3OTE0NDA3Nzh8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=530&amp;q=60" alt="Portrait of Tom Achebe" width="800" height="1200" loading="lazy"></div></figure>
       <h3 class="m-text-3">Tom Achebe</h3>
       <p class="m-text-4">Nail surgery and diabetic foot care</p>
       <p class="m-text">Ask him about ingrown toenails, wounds that are slow to heal and the yearly diabetic check.</p>
     </li>
-    <li class="te-person cell cell--pale" data-8b-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-8b-enter="92%">
+    <li class="te-person cell cell--pale" data-site-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-site-enter="92%">
       <figure class="te-photo"><div class="te-photo__mask"><img src="https://images.unsplash.com/photo-1691177418473-8df169e0cbc6?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTd8fG51cnNlJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8MXx8fDE3OTE1NzAzMDl8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=530&amp;q=60" alt="Portrait of Mei Lin Park" width="800" height="1200" loading="lazy"></div></figure>
       <h3 class="m-text-3">Mei Lin Park</h3>
       <p class="m-text-4">Children's feet and home visits</p>
@@ -1688,11 +1681,11 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </ul>
 </section>
 <!-- home-visits: home visit offer on the left, a round portrait with three growing rings on the right (animation: scene:home) -->
-<section id="home" class="cell" data-8b-section="home-visits" aria-labelledby="home-title">
+<section id="home" class="cell" data-site-section="home-visits" aria-labelledby="home-title">
   <div class="ho-text">
     <h2 class="m-text-2" id="home-title">We come to you</h2>
     <p class="m-text">After surgery, housebound, or caring for someone who is: we bring the full kit to homes and care homes within six miles of the clinic. Same podiatrists, same prices, plus £15 for the journey.</p>
-    <ul class="ho-list m-text-4" data-8b-items>
+    <ul class="ho-list m-text-4" data-site-items>
       <li>Diabetic foot checks</li>
       <li>Nail care</li>
       <li>Corns and calluses</li>
@@ -1708,7 +1701,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 <!-- prices: lime note cell and a pale list of seven services with duration and price -->
-<section id="prices" data-8b-section="prices" aria-labelledby="prices-title">
+<section id="prices" data-site-section="prices" aria-labelledby="prices-title">
   <div class="pr-note cell cell--lime">
     <div class="pr-note__text">
       <h2 class="m-text-2" id="prices-title">Prices, plainly</h2>
@@ -1717,43 +1710,43 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
     <a class="m-link m-text-4" href="#faq">Can I claim on insurance?</a>
   </div>
   <div class="pr-list cell cell--pale">
-    <dl data-8b-items>
-      <div class="pr-row" data-8b-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-8b-enter="92%"><dt class="m-text-3">Initial assessment<span class="m-text-4">History, examination and a first treatment</span></dt><dd class="m-text-4 pr-time">45 min</dd><dd class="m-text-3">£58</dd></div>
-      <div class="pr-row" data-8b-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-8b-enter="92%"><dt class="m-text-3">Routine treatment<span class="m-text-4">Nails, corns and calluses</span></dt><dd class="m-text-4 pr-time">30 min</dd><dd class="m-text-3">£46</dd></div>
-      <div class="pr-row" data-8b-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-8b-enter="92%"><dt class="m-text-3">Gait and biomechanics<span class="m-text-4">Treadmill video and a written report</span></dt><dd class="m-text-4 pr-time">60 min</dd><dd class="m-text-3">£95</dd></div>
-      <div class="pr-row" data-8b-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-8b-enter="92%"><dt class="m-text-3">Custom insoles<span class="m-text-4">Scan, design, milling and fitting</span></dt><dd class="m-text-4 pr-time">2 visits</dd><dd class="m-text-3">£320</dd></div>
-      <div class="pr-row" data-8b-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-8b-enter="92%"><dt class="m-text-3">Nail surgery<span class="m-text-4">One side of one nail, with two dressings</span></dt><dd class="m-text-4 pr-time">75 min</dd><dd class="m-text-3">£395</dd></div>
-      <div class="pr-row" data-8b-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-8b-enter="92%"><dt class="m-text-3">Verruca treatment<span class="m-text-4">Per session; most need three</span></dt><dd class="m-text-4 pr-time">20 min</dd><dd class="m-text-3">£70</dd></div>
-      <div class="pr-row" data-8b-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-8b-enter="92%"><dt class="m-text-3">Home visit<span class="m-text-4">Added to any treatment within six miles</span></dt><dd class="m-text-4 pr-time">travel</dd><dd class="m-text-3">£15</dd></div>
+    <dl data-site-items>
+      <div class="pr-row" data-site-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-site-enter="92%"><dt class="m-text-3">Initial assessment<span class="m-text-4">History, examination and a first treatment</span></dt><dd class="m-text-4 pr-time">45 min</dd><dd class="m-text-3">£58</dd></div>
+      <div class="pr-row" data-site-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-site-enter="92%"><dt class="m-text-3">Routine treatment<span class="m-text-4">Nails, corns and calluses</span></dt><dd class="m-text-4 pr-time">30 min</dd><dd class="m-text-3">£46</dd></div>
+      <div class="pr-row" data-site-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-site-enter="92%"><dt class="m-text-3">Gait and biomechanics<span class="m-text-4">Treadmill video and a written report</span></dt><dd class="m-text-4 pr-time">60 min</dd><dd class="m-text-3">£95</dd></div>
+      <div class="pr-row" data-site-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-site-enter="92%"><dt class="m-text-3">Custom insoles<span class="m-text-4">Scan, design, milling and fitting</span></dt><dd class="m-text-4 pr-time">2 visits</dd><dd class="m-text-3">£320</dd></div>
+      <div class="pr-row" data-site-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-site-enter="92%"><dt class="m-text-3">Nail surgery<span class="m-text-4">One side of one nail, with two dressings</span></dt><dd class="m-text-4 pr-time">75 min</dd><dd class="m-text-3">£395</dd></div>
+      <div class="pr-row" data-site-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-site-enter="92%"><dt class="m-text-3">Verruca treatment<span class="m-text-4">Per session; most need three</span></dt><dd class="m-text-4 pr-time">20 min</dd><dd class="m-text-3">£70</dd></div>
+      <div class="pr-row" data-site-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-site-enter="92%"><dt class="m-text-3">Home visit<span class="m-text-4">Added to any treatment within six miles</span></dt><dd class="m-text-4 pr-time">travel</dd><dd class="m-text-3">£15</dd></div>
     </dl>
   </div>
 </section>
 <!-- faq: six questions and answers (native <details>) with a green heading cell and the front desk phone (animation: scene:faq) -->
-<section id="faq" data-8b-section="faq" aria-labelledby="faq-title">
+<section id="faq" data-site-section="faq" aria-labelledby="faq-title">
   <div class="fq-head cell cell--green">
     <div class="fq-head__inner">
       <h2 class="m-text-2" id="faq-title">Questions we hear at the door</h2>
       <p class="m-text">Something else on your mind? Call the front desk and ask; that's what it's for.</p>
-      <a data-8b-placeholder="phone" class="m-link m-text-4" href="tel:+441150000000">0115 000 0000</a>
+      <a data-site-placeholder="phone" class="m-link m-text-4" href="tel:+441150000000">0115 000 0000</a>
     </div>
   </div>
-  <div class="fq-list" data-8b-items data-8b-fixed="6" data-8b-box="faq-list">
-    <details class="fq-item cell cell--pale" data-8b-box="faq-item"><summary><span class="m-text-3">Do I need a referral from my GP?</span><span class="fq-mark" aria-hidden="true"></span></summary><p class="m-text">No. You can book directly with us. If something needs your GP or a scan, we write to them with what we found.</p></details>
-    <details class="fq-item cell cell--pale" data-8b-box="faq-item"><summary><span class="m-text-3">Will nail surgery hurt?</span><span class="fq-mark" aria-hidden="true"></span></summary><p class="m-text">The injection stings for a few seconds; after that the toe is numb for the whole procedure. Most people take paracetamol that evening and nothing after.</p></details>
-    <details class="fq-item cell cell--pale" data-8b-box="faq-item"><summary><span class="m-text-3">What should I bring to my first visit?</span><span class="fq-mark" aria-hidden="true"></span></summary><p class="m-text">Your usual shoes, including the pair that hurts, a list of any medication and shorts or loose trousers for the gait track.</p></details>
-    <details class="fq-item cell cell--pale" data-8b-box="faq-item"><summary><span class="m-text-3">How long do custom insoles last?</span><span class="fq-mark" aria-hidden="true"></span></summary><p class="m-text">Two to four years for everyday shoes, less for heavy running. A yearly check and re-cover are included for the first two years.</p></details>
-    <details class="fq-item cell cell--pale" data-8b-box="faq-item"><summary><span class="m-text-3">Do you see children?</span><span class="fq-mark" aria-hidden="true"></span></summary><p class="m-text">Yes, from first steps upwards. Children's appointments are longer, and a parent stays in the room throughout.</p></details>
-    <details class="fq-item cell cell--pale" data-8b-box="faq-item"><summary><span class="m-text-3">Can I claim on my health insurance?</span><span class="fq-mark" aria-hidden="true"></span></summary><p class="m-text">Most insurers cover podiatry. Bring your policy and authorisation numbers and we invoice them directly, so you pay only any excess.</p></details>
+  <div class="fq-list" data-site-items data-site-fixed="6" data-site-box="faq-list">
+    <details class="fq-item cell cell--pale" data-site-box="faq-item"><summary><span class="m-text-3">Do I need a referral from my GP?</span><span class="fq-mark" aria-hidden="true"></span></summary><p class="m-text">No. You can book directly with us. If something needs your GP or a scan, we write to them with what we found.</p></details>
+    <details class="fq-item cell cell--pale" data-site-box="faq-item"><summary><span class="m-text-3">Will nail surgery hurt?</span><span class="fq-mark" aria-hidden="true"></span></summary><p class="m-text">The injection stings for a few seconds; after that the toe is numb for the whole procedure. Most people take paracetamol that evening and nothing after.</p></details>
+    <details class="fq-item cell cell--pale" data-site-box="faq-item"><summary><span class="m-text-3">What should I bring to my first visit?</span><span class="fq-mark" aria-hidden="true"></span></summary><p class="m-text">Your usual shoes, including the pair that hurts, a list of any medication and shorts or loose trousers for the gait track.</p></details>
+    <details class="fq-item cell cell--pale" data-site-box="faq-item"><summary><span class="m-text-3">How long do custom insoles last?</span><span class="fq-mark" aria-hidden="true"></span></summary><p class="m-text">Two to four years for everyday shoes, less for heavy running. A yearly check and re-cover are included for the first two years.</p></details>
+    <details class="fq-item cell cell--pale" data-site-box="faq-item"><summary><span class="m-text-3">Do you see children?</span><span class="fq-mark" aria-hidden="true"></span></summary><p class="m-text">Yes, from first steps upwards. Children's appointments are longer, and a parent stays in the room throughout.</p></details>
+    <details class="fq-item cell cell--pale" data-site-box="faq-item"><summary><span class="m-text-3">Can I claim on my health insurance?</span><span class="fq-mark" aria-hidden="true"></span></summary><p class="m-text">Most insurers cover podiatry. Bring your policy and authorisation numbers and we invoice them directly, so you pay only any excess.</p></details>
   </div>
 </section>
 <!-- contact: call-back form with eight topics and a lime cell with the clinic address, contacts and opening hours -->
-<section id="contact" data-8b-section="contact" aria-labelledby="contact-title">
+<section id="contact" data-site-section="contact" aria-labelledby="contact-title">
   <div class="ct-form cell cell--pale">
     <div class="ct-form__head">
       <h2 class="m-text-2" id="contact-title">Book an assessment</h2>
       <p class="m-text">Tell us a little and we'll call you back within one working day to find a time that suits.</p>
     </div>
-    <form data-8b-placeholder="form" action="#" method="post">
+    <form data-site-placeholder="form" action="#" method="post">
       <label class="m-field"><span class="m-field__label">Your name</span><input class="m-field__control" name="name" type="text" autocomplete="name" required></label>
       <label class="m-field"><span class="m-field__label">Phone</span><input class="m-field__control" name="phone" type="tel" autocomplete="tel" required></label>
       <label class="m-field ct-wide"><span class="m-field__label">Email</span><input class="m-field__control" name="email" type="email" autocomplete="email"></label>
@@ -1765,53 +1758,53 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
     </form>
   </div>
   <div class="ct-details cell cell--lime">
-    <div class="ct-block" data-8b-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-8b-enter="92%"><h3 class="m-text-3">The clinic</h3><p class="m-text">1 Example Street, Lace Market, Nottingham NG1 0ZZ. Step-free entrance from the street.</p></div>
-    <div class="ct-block" data-8b-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-8b-enter="92%"><h3 class="m-text-3">Call or write</h3><a data-8b-placeholder="phone" class="m-link m-text" href="tel:+441150000000">0115 000 0000</a><a data-8b-placeholder="email" class="m-link m-text" href="mailto:hello@footnote.example">hello@footnote.example</a></div>
-    <div class="ct-block" data-8b-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-8b-enter="92%"><h3 class="m-text-3">Opening hours</h3>
+    <div class="ct-block" data-site-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-site-enter="92%"><h3 class="m-text-3">The clinic</h3><p class="m-text">1 Example Street, Lace Market, Nottingham NG1 0ZZ. Step-free entrance from the street.</p></div>
+    <div class="ct-block" data-site-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-site-enter="92%"><h3 class="m-text-3">Call or write</h3><a data-site-placeholder="phone" class="m-link m-text" href="tel:+441150000000">0115 000 0000</a><a data-site-placeholder="email" class="m-link m-text" href="mailto:hello@footnote.example">hello@footnote.example</a></div>
+    <div class="ct-block" data-site-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-site-enter="92%"><h3 class="m-text-3">Opening hours</h3>
       <dl class="ct-hours m-text"><dt>Monday to Friday</dt><dd>8:00 to 19:00</dd><dt>Saturday</dt><dd>9:00 to 14:00</dd><dt>Sunday</dt><dd>Closed</dd></dl>
     </div>
   </div>
 </section>
 </main>
 <!-- footer: lime footer: wordmark with a line, two link columns, the address and phone, and the legal line -->
-<footer id="footer" class="cell cell--lime" data-8b-section="footer">
+<footer id="footer" class="cell cell--lime" data-site-section="footer">
   <div class="ft__brand">
     <p class="ft__mark">Footnote</p>
     <p class="m-text">Podiatry in Nottingham. Feet first; everything else follows.</p>
   </div>
-  <div class="ft__col" data-8b-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-8b-enter="92%">
+  <div class="ft__col" data-site-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-site-enter="92%">
     <h2 class="m-text-3">Clinic</h2>
     <a class="m-link" href="#visit">First visit</a>
     <a class="m-link" href="#conditions">Conditions</a>
     <a class="m-link" href="#gait">Gait lab</a>
   </div>
-  <div class="ft__col" data-8b-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-8b-enter="92%">
+  <div class="ft__col" data-site-motion="stride" style="--stride-translate-x-from: 36px; --stride-rotate-from: 1.5deg" data-site-enter="92%">
     <h2 class="m-text-3">Care</h2>
     <a class="m-link" href="#orthotics">Custom insoles</a>
     <a class="m-link" href="#prices">Prices</a>
     <a class="m-link" href="#contact">Book a visit</a>
   </div>
-  <div class="ft__col" data-8b-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-8b-enter="92%">
+  <div class="ft__col" data-site-motion="stride" style="--stride-translate-x-from: -36px; --stride-rotate-from: -1.5deg" data-site-enter="92%">
     <h2 class="m-text-3">Visit</h2>
     <p class="m-text">1 Example Street, Lace Market, Nottingham NG1 0ZZ</p>
-    <a data-8b-placeholder="phone" class="m-link" href="tel:+441150000000">0115 000 0000</a>
+    <a data-site-placeholder="phone" class="m-link" href="tel:+441150000000">0115 000 0000</a>
   </div>
   <div class="ft__small m-text-4">
-    <p>© 2026 Footnote Podiatry Ltd. All podiatrists registered with the HCPC. · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p>
+    <p>© 2026 Footnote Podiatry Ltd. All podiatrists registered with the HCPC.</p>
     <a class="m-link" href="#opening">Back to the top</a>
   </div>
 </footer>
 </div>
 
 
-<script data-8b-part="8b">
+<script data-site-part="8b">
 (() => {
 const root = document.documentElement;
 const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
 && CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
 const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
 const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
-const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[site] ${name} failed`, error); } };
 const measures = new Set();
 let queued = false;
 const measure = fn => { measures.add(fn); guard('measure', fn); };
@@ -1826,17 +1819,17 @@ let settled;
 window.motionReady = new Promise(resolve => { settled = resolve; });
 
 ready(() => {
-if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
-const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+if (live) guard('copies', () => document.querySelectorAll('[data-site-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-site-copies').trim().split(/\s+/);
 const n = Math.max(0, parseInt(count, 10) || 0);
 const sources = mode === 'children' ? [...element.children] : [element];
 const clean = copy => {
-copy.removeAttribute('data-8b-copies');
+copy.removeAttribute('data-site-copies');
 copy.setAttribute('aria-hidden', 'true');
 copy.setAttribute('inert', '');
 copy.classList.add('is-copy');
 [copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
-[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+[copy, ...copy.querySelectorAll('[data-site-box]')].forEach(node => node.removeAttribute('data-site-box'));
 copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
 if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
 };
@@ -1854,15 +1847,15 @@ document.fonts.ready.then(remeasure);
 addEventListener('load', remeasure);
 
 guard('box', () => {
-const boxes = [...document.querySelectorAll('[data-8b-box]')];
+const boxes = [...document.querySelectorAll('[data-site-box]')];
 measure(() => {
 const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
 for (const element of boxes) {
-const section = element.closest('[data-8b-section]') || root;
+const section = element.closest('[data-site-section]') || root;
 if (!bases.has(section)) bases.set(section, box(section));
 const own = box(element), base = bases.get(section);
 const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
-for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+for (const token of element.getAttribute('data-site-box').trim().split(/\s+/)) {
 const [name, where] = token.split('@');
 const target = where === 'section' ? section : where === 'html' ? root : element;
 for (const [key, value] of Object.entries(values)) {
@@ -1902,8 +1895,8 @@ if (!running) { running = true; last = performance.now(); requestAnimationFrame(
 });
 
 if (live) guard('enter', () => {
-const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
-let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+const at = element => { const own = parseFloat(element.getAttribute('data-site-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-site-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-site-enter')) }));
 let checking = false;
 const check = () => {
 checking = false;
@@ -1915,11 +1908,11 @@ addEventListener('scroll', queue, { passive: true });
 });
 
 if (live) guard('split', () => {
-sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+sheet('[data-site-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-site-split=lines]>.line:not(:last-child){margin-bottom:0}[data-site-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-site-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
 const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
 const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
 const split = element => {
-const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+const mode = element.getAttribute('data-site-split'), again = sources.has(element);
 if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
 const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
 while (walker.nextNode()) texts.push(walker.currentNode);
@@ -1966,22 +1959,22 @@ busy = true;
 setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
 };
 const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
-document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
-measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+document.fonts.ready.then(() => document.querySelectorAll('[data-site-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-site-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
 });
 
 if (live) guard('loops', () => {
-sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+sheet('[data-site-off],[data-site-off]::before,[data-site-off]::after{animation-play-state:paused!important}');
 const seen = new Set(), loops = new Map(), started = new Set();
 let looking = false;
 const watch = new IntersectionObserver(entries => {
 entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
-loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+loops.forEach((section, element) => element.toggleAttribute('data-site-off', !seen.has(element) && !seen.has(section)));
 });
 const look = animations => animations.forEach(animation => {
 const element = animation.effect?.target;
 if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
-const section = element.closest('[data-8b-section],section,header,footer') || element;
+const section = element.closest('[data-site-section],section,header,footer') || element;
 loops.set(element, section); watch.observe(element); watch.observe(section);
 });
 look(document.getAnimations());
@@ -1992,10 +1985,10 @@ if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; s
 }, true);
 });
 
-document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+document.querySelectorAll('[data-site-bar~="hide"]').forEach(bar => guard('bar', () => {
 let after = 0, last = scrollY, travel = 0, frame = 0;
 measure(() => {
-const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+const value = (bar.getAttribute('data-site-bar-after') || '0px').trim();
 if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
 else if (/px$|^\d/.test(value)) after = parseFloat(value);
 else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
@@ -2004,14 +1997,14 @@ const update = () => {
 frame = 0;
 const y = scrollY, dy = y - last;
 last = y;
-if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-site-hidden'); travel = 0; return; }
 if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
 travel += dy;
-if (travel > 6) bar.setAttribute('data-8b-hidden', '');
-else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+if (travel > 6) bar.setAttribute('data-site-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-site-hidden');
 };
 addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
-bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+bar.addEventListener('focusin', () => bar.removeAttribute('data-site-hidden'));
 update();
 }));
 
